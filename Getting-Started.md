@@ -34,5 +34,4 @@ In order to create a plugin for the code generator, you should create a class th
 
 # Test the plugin
 To test your plugin, you need to create a run configuration for Pidesco and make sure that your plugin is enabled.
-![](https://ibb.co/dfwN23C)
-![](https://ibb.co/zxgcD7b)
+
