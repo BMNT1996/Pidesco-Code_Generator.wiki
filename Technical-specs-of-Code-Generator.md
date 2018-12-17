@@ -1,4 +1,4 @@
-# Technichal specs of Code Generator
+# Technical specs of Code Generator
 
 ## Extension Point
 
@@ -26,7 +26,7 @@ This is the list of services provide by Code Generator.
 * `getDisplay` - Obtains the display object used in pidesco
 * `getSimpleCodes` - Obtains the simple codes loaded in the program
 
-To use a service from Code Generator you only have to acess the service interface using service reference, then you call the service, like this:
+To use a service from Code Generator you only have to access the service interface using service reference, then you call the service, like this:
 
 `BundleContext context = GraphicalSimpleCodeActivator.getContext();`
 
