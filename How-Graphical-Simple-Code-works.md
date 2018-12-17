@@ -1,11 +1,11 @@
 # How Code Generator works for a final user
 
-In this wiki you can find out how this plugin works from an end user point of view. This program is a plugin for Code Generator and extend the fuctionality of simple codes. 
+In this wiki you can find out how this plugin works from an end user point of view. This program is a plugin for Code Generator and extend the functionality of simple codes. 
 
 With this plugin the user can substitute the default variables values to the values that they should be, with the help of a graphical interface.
 
 
-The user can find this plugin in the list by clicling in "Complex Code and Plug-ins". To opened it, you just need to double click it and a window will open.
+The user can find this plugin in the list by clicking in "Complex Code and Plug-ins". To opened it, you just need to double click it and a window will open.
 
 ![](https://user-images.githubusercontent.com/44981097/50049624-4c582f00-00e1-11e9-9bd6-c28cae00af05.png)
 
@@ -15,5 +15,5 @@ When the window opened, you have to choose the simple code and confirm it to app
 
 ![](https://user-images.githubusercontent.com/44981097/50049626-4c582f00-00e1-11e9-8842-816c72c5bbc6.png)
 
-By clicking in "Generate Code", the code is generate with the news values to variables.
+By clicking in "Generate Code", the code is generated with the news values to variables.
 ![](https://user-images.githubusercontent.com/44981097/50049627-4c582f00-00e1-11e9-9dfb-ca59fb32a7d2.png)
