@@ -2,6 +2,14 @@
 
 ## Extension Point
 
+The Code Generator have one extension point. This extension point is done through the CGCode interface. This interface presents the following methods:
+
+* getCodeType - Obtain the type of the code (by default is considered as PLUGIN for a easier extensibility)
+* getCodeName - The name of the code used to be showed in the list of the graphic interface
+* resultCodeToWrite - Returns the code that should be write at the cursor
+
+In order to develop plugins for Code Generator, the only requirement is a class that implements this interface.
+
 ## Services
 
 This is the list of services provide by Code Generator.
@@ -17,6 +25,16 @@ This is the list of services provide by Code Generator.
 * `generateToStringFromArrayList` - Generate the toString to the file
 * `getDisplay` - Obtains the display object used in pidesco
 * `getSimpleCodes` - Obtains the simple codes loaded in the program
+
+To use a service from Code Generator you only have to acess the service interface using service reference, then you call the service, like this:
+
+`BundleContext context = GraphicalSimpleCodeActivator.getContext();`
+
+`ServiceReference<CodeGeneratorServices> serviceReference = context.getServiceReference(CodeGeneratorServices.class);`
+
+`CodeGeneratorServices codeGeneratorServ = context.getService(serviceReference); `
+
+`Display display = codeGeneratorServ.getDisplay()`
 
 ## UML
 
