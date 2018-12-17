@@ -4,9 +4,9 @@
 
 The Code Generator have one extension point. This extension point is done through the CGCode interface. This interface presents the following methods:
 
-* getCodeType - Obtain the type of the code (by default is considered as PLUGIN for a easier extensibility)
-* getCodeName - The name of the code used to be showed in the list of the graphic interface
-* resultCodeToWrite - Returns the code that should be write at the cursor
+* `getCodeType` - Obtain the type of the code (by default is considered as PLUGIN for a easier extensibility)
+* `getCodeName` - The name of the code used to be showed in the list of the graphic interface
+* `resultCodeToWrite` - Returns the code that should be write at the cursor
 
 In order to develop plugins for Code Generator, the only requirement is a class that implements this interface.
 
